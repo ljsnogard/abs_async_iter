@@ -11,4 +11,4 @@ license = "AGPL-3.0-or-later"
 readme = "README.md"
 
 [dependencies]
-abs_cancel = { git = "https://gitee.com/lino_snsalias/cancel_rs.git" }
+abs_cancel = { git = "https://github.com/ljsnogard/cancel_rs.git" }
